@@ -67,7 +67,7 @@ jobs:
 
       - name: Build and push application Docker image
         id: push-app
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           push: true
@@ -75,7 +75,7 @@ jobs:
 
       - name: Build and push Shibboleth SP Docker image
         id: push-shibboleth-sp
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
             context: ./shibboleth
             push: true
