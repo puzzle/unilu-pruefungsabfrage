@@ -110,7 +110,7 @@ jobs:
       - name: Setup Node for cdxgen
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 26
 
       - name: Install cdxgen
         run: npm install -g @appthreat/cdxgen
